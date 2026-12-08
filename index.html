@@ -69,7 +69,7 @@ th{color:var(--muted);font-weight:600}
 <header>
   <div>
     <h1>🌊 IoT Flood Monitoring &amp; Early Warning System</h1>
-    <small id="lokasi">ISI_NAMA_LOKASI_BENDUNGAN · ESP32 + HC-SR04 · ThingSpeak</small>
+    <small id="lokasi">BENDUNGAN KUNCIR · ESP32 + HC-SR04 · ThingSpeak</small>
   </div>
   <div class="row">
     <span id="koneksi" class="pill">Menghubungkan…</span>
@@ -217,8 +217,8 @@ th{color:var(--muted);font-weight:600}
    1. CONFIG - WAJIB DIISI
    ===================================================================== */
 const CONFIG = {
-  CHANNEL_ID:   "ISI_CHANNEL_ID",       // ThingSpeak > Channel > Channel ID (angka)
-  READ_API_KEY: "ISI_READ_API_KEY",     // Isi jika channel Private. Jika Public, kosongkan: ""
+  CHANNEL_ID:   "3614156",       // ThingSpeak > Channel > Channel ID (angka)
+  READ_API_KEY: "ANQXZX6X1G4RDDWQ",     // Isi jika channel Private. Jika Public, kosongkan: ""
   REFRESH_DETIK: 20,                    // jeda ambil data (≈ interval kirim ESP32)
   INTERVAL_KIRIM_DETIK: 20              // samakan dgn INTERVAL_KIRIM_MS di ESP32 (untuk deteksi data terputus)
 };
