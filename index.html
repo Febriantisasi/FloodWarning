@@ -339,22 +339,22 @@ const CONFIG = {
 // Profil lokasi pertama (default). Nilai di sini dipakai saat dashboard pertama kali dibuka.
 const PROFIL_AWAL = {
   id: "lokasi-1",                              // kode unik profil (tidak perlu diubah)
-  nama: "ISI_NAMA_LOKASI",                     // contoh: "Bendungan Prototipe Lab Kontrol"
-  jenis: "Wadah prototipe",                    // pilihan: Wadah prototipe / Bendungan / Sungai / ...
-  alamat: "ISI_ALAMAT_DESA_KECAMATAN_KABUPATEN",
-  lat: "ISI_LATITUDE",                         // contoh: "-6.914744"
-  lon: "ISI_LONGITUDE",                        // contoh: "107.609810"
-  elev: "",                                    // elevasi m dpl (boleh kosong)
-  tanggal: "",                                 // tanggal pemasangan (boleh kosong)
-  peneliti: "ISI_NAMA_PENELITI",
-  channelId: "ISI_CHANNEL_ID",                 // ThingSpeak > channel > Channel ID (angka)
-  readKey: "ISI_READ_API_KEY",                 // kosongkan "" jika channel Public
-  tinggiSensor: 30,                            // cm, samakan dengan TINGGI_SENSOR_CM di ESP32
-  kedalaman: 25,                               // cm, samakan dengan KEDALAMAN_BENDUNGAN_CM di ESP32
+  nama: "Bendungan Kuncir",                     // contoh: "Bendungan Prototipe Lab Kontrol"
+  jenis: "Simulasi prototipe",                    // pilihan: Wadah prototipe / Bendungan / Sungai / ...
+  alamat: "Desa Maguan, Kec.Berbek, Kab. Nganjuk",
+  lat: "-7.673283",                         // contoh: "-6.914744"
+  lon: "111.843214",                        // contoh: "107.609810"
+  // elev: "",                                    // elevasi m dpl (boleh kosong)
+  tanggal: "9 Desember 2026",                  / tanggal pemasangan (boleh kosong)
+  peneliti: "Febrianti Silviana Saputri",
+  channelId: "3614156",                 // ThingSpeak > channel > Channel ID (angka)
+  readKey: "ANQXZX6X1G4RDDWQ",                 // kosongkan "" jika channel Public
+  tinggiSensor: 300,                            // cm, samakan dengan TINGGI_SENSOR_CM di ESP32
+  kedalaman: 250,                               // cm, samakan dengan KEDALAMAN_BENDUNGAN_CM di ESP32
   pW: 50,                                      // % batas WASPADA, samakan dengan ESP32
   pB: 80,                                      // % batas BAHAYA, samakan dengan ESP32
-  lajuCepat: 2,                                // cm/menit batas laju CEPAT, samakan dengan ESP32
-  catatan: ""
+  lajuCepat: 5,                                // cm/menit batas laju CEPAT, samakan dengan ESP32
+  catatan: "Bendungan Kuncir adalah aliran air utama yang menghubungkan air dari pegunungan menuju daerah kota"
 };
 
 /* ---------- 2. VARIABEL GLOBAL (penyimpan keadaan program) ---------- */
